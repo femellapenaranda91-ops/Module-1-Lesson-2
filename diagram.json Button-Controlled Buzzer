@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "author": "Femella Lee Penaranda",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-buzzer",
+      "id": "bz1",
+      "top": 31.2,
+      "left": 424.2,
+      "attrs": { "volume": "0.1" }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "btn1",
+      "top": 57,
+      "left": 300.6,
+      "rotate": 90,
+      "attrs": { "color": "blue", "xray": "1" }
+    }
+  ],
+  "connections": [
+    [ "btn1:2.l", "uno:2", "cyan", [ "v-67.2", "h-86.6" ] ],
+    [ "btn1:1.r", "uno:GND.2", "violet", [ "v115.4", "h-172.8" ] ],
+    [ "bz1:2", "uno:8", "red", [ "v0", "h57.2", "v-144", "h-345.6" ] ],
+    [ "bz1:1", "uno:GND.3", "green", [ "v115.2", "h-259.2" ] ]
+  ],
+  "dependencies": {}
+}
