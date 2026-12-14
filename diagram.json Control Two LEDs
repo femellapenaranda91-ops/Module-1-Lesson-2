@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "author": "Femella Lee Penaranda
+  ",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": -22.2, "left": 290.8, "attrs": {} },
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": -92.05,
+      "left": 67.2,
+      "attrs": { "value": "220" }
+    },
+    { "type": "wokwi-led", "id": "led1", "top": -157.2, "left": 119, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": -157.2,
+      "left": 234.2,
+      "attrs": { "color": "green" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": -92.05,
+      "left": 172.8,
+      "attrs": { "value": "220" }
+    }
+  ],
+  "connections": [
+    [ "bb1:16t.a", "bb1:tn.13", "red", [ "v0" ] ],
+    [ "bb1:11t.a", "bb1:tn.9", "violet", [ "v0" ] ],
+    [ "uno:GND.1", "bb1:tn.1", "black", [ "v0" ] ],
+    [ "bb1:16t.e", "led2:C", "gray", [ "v9.6", "h-220.8" ] ],
+    [ "bb1:15t.e", "led2:A", "magenta", [ "v9.6", "h-192", "v-182.4", "h-9.6" ] ],
+    [ "bb1:11t.e", "led1:C", "green", [ "v9.6", "h-278.4", "v9.6" ] ],
+    [ "bb1:10t.e", "led1:A", "orange", [ "v9.6", "h-240" ] ],
+    [ "bb1:10t.a", "r1:2", "cyan", [ "v0", "h-268.8" ] ],
+    [ "r1:1", "uno:8", "gold", [ "v67.2", "h105.6" ] ],
+    [ "r2:1", "uno:9", "green", [ "v0", "h-19.2" ] ],
+    [ "r2:2", "bb1:15t.a", "blue", [ "v0", "h8.4", "v124.8" ] ]
+  ],
+  "dependencies": {}
+}
